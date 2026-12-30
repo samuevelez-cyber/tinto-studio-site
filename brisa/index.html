@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brisa — Calm Guided Breathing · Tinto Studio</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #141922;
+      --border: #232a38;
+      --text: #f5efe6;
+      --muted: #b5aea3;
+      --amber: #e8b87d;
+      --sage: #89b0a4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #151d2a 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .card {
+      max-width: 620px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .orb {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 38% 35%, #f5d8aa 0%, var(--amber) 45%, var(--sage) 100%);
+      box-shadow: 0 0 42px rgba(232, 184, 125, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      letter-spacing: 0.4px;
+    }
+    .sub {
+      color: var(--amber);
+      font-size: 16px;
+      margin: 0 0 18px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 0 0 24px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      font-size: 13px;
+      color: var(--text);
+      background: #1a212e;
+      border: 1px solid rgba(137, 176, 164, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 12px;
+    }
+    .btn-primary {
+      background: var(--amber);
+      color: #0b0e14;
+    }
+    .btn-ghost {
+      border: 1px solid var(--border);
+      color: var(--sage);
+    }
+    footer {
+      margin-top: 26px;
+      font-size: 12px;
+      color: #7b818c;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="orb" aria-hidden="true"></div>
+    <h1>Brisa</h1>
+    <p class="sub">Calm 4-7-8 &amp; Guided Breathing · Respiración 4-7-8 y Calma</p>
+    <p>
+      Zero account. Zero ads. Opens directly to calm breathing with gentle screen-off haptics,
+      eyes-closed bedtime glow, and non-exclusive audio that lets your own music keep playing.
+    </p>
+    <div class="pills">
+      <span class="pill">100% Free v1.0</span>
+      <span class="pill">EN &amp; Español</span>
+      <span class="pill">Screen-Off Ready</span>
+      <span class="pill">1-Tap Widget</span>
+    </div>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacy.html">Privacy Policy / Privacidad</a>
+      <a class="btn btn-ghost" href="mailto:tintostudio.support@gmail.com">Support · Contacto</a>
+    </div>
+    <footer>Crafted in Colombia by Tinto Studio · <code>com.tintostudio.brisa</code></footer>
+  </main>
+</body>
+</html>
